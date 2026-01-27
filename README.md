@@ -61,20 +61,7 @@ This repository contains the final penetration testing project completed for **E
 8. **SSH Access to Ubuntu** → Using webmaster creds  
 9. **AWS Credential Discovery** → Exposed access keys  
 10. **S3 Bucket Access** → Retrieved identity‑revealing images  
-11. **Final Flag** → Masked DJ = **Professor Shivers**
-
----
-
-## 🖼️ Repository Structure  
-## 📁 Penetration-Testing-Report
-- 📄 README.md
-- 📄 ENPM634_FinalProject_Group15.pdf
-- 📁 screenshots/
-- 📁 flags/
-- 📁 exploitation/
-- 📁 enumeration/
-- 📁 aws/
-- 🌐 index.html
+11. **Final Flag** → Masked DJ
 
 
 ---
