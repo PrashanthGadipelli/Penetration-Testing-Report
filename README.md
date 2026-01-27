@@ -1,11 +1,8 @@
-# 🛡️ Shadow Seekers – Penetration Testing Report  
+# 🛡️ Penetration Testing Report  
 ### *Securing The Masked DJ’s Identity and IT Assets*
 
 ## 📌 Overview  
 This repository contains the final penetration testing project completed for **ENPM634 – Final Project (Group 15)**. The assessment simulates a real‑world offensive security engagement targeting a fictional organization known as **The Masked DJ**. The objective was to identify vulnerabilities, exploit weaknesses, escalate privileges, and ultimately uncover the identity of the Masked DJ.
-
-A static webpage version of the report is available here:  
-🔗 **https://prashanthgadipelli.github.io/Penetration-Testing-Report/**
 
 ---
 
@@ -69,15 +66,15 @@ A static webpage version of the report is available here:
 ---
 
 ## 🖼️ Repository Structure  
-📁 Penetration-Testing-Report
-│── 📄 README.md
-│── 📄 ENPM634_FinalProject_Group15.pdf
-│── 📁 screenshots/
-│── 📁 flags/
-│── 📁 exploitation/
-│── 📁 enumeration/
-│── 📁 aws/
-│── 🌐 index.html
+## 📁 Penetration-Testing-Report
+- 📄 README.md
+- 📄 ENPM634_FinalProject_Group15.pdf
+- 📁 screenshots/
+- 📁 flags/
+- 📁 exploitation/
+- 📁 enumeration/
+- 📁 aws/
+- 🌐 index.html
 
 
 ---
@@ -101,11 +98,6 @@ A static webpage version of the report is available here:
 
 ---
 
-## 👥 Team Members  
-- **Prashanth Gadipelli**  
-- **Sai Halaharvi**  
-- **Steve Kwon**  
-- **Darpan Nagendra Karur**
 
 ---
 
